@@ -46,7 +46,7 @@
   "renderMode": "CANVAS",
   "resetOnSubmit": true,
   "responsiveBehavior": "fill",
-  "rightColumn": 22,
+  "rightColumn": 63,
   "topRow": 16,
   "type": "PHONE_INPUT_WIDGET",
   "version": 1,
